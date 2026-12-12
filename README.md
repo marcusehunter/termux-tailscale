@@ -1,6 +1,6 @@
 # Termux Tailscale node setup
 
-`termux-setup.sh` turns an Android phone into an SSH-accessible Tailscale node using native Termux. No root, chroot or proot.
+`install.sh` turns an Android phone into an SSH-accessible Tailscale node using native Termux. No root, chroot or proot.
 
 > **Status:** checked with ShellCheck and dry runs against stand-in Termux commands. It has not yet been run on a real phone.
 
